@@ -99,6 +99,11 @@ $ agent-rules print
 - `check` reads plain Markdown headings (`# ` title, `## ` rules); a rules file in another format needs its own checker.
 - The ten rules are one operator's field practice; treat them as strong defaults, not standards.
 
+## License
+
+The code is available under the [MIT License](LICENSE). The playbook, README,
+examples, and other prose are available under [CC BY 4.0](LICENSE-CC-BY-4.0).
+
 ## About
 
 Built by Ravi Shanker Chaturvedi at RAD Media, Mumbai. This is the rulebook our own agent team works by; we build AI systems for growing businesses. Questions, bugs or a custom build: open an issue.

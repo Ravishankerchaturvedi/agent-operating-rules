@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "agent-operating-rules"
-version = "0.1.0"
+version = "0.1.1"
 description = "Ten field-written operating rules for AI coding agents - prove state, no fake work, never rush a missed slot - plus a checker that keeps any shareable rules file honest."
 readme = "README.md"
 license = { text = "MIT" }
