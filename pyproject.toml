@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-operating-rules"
+version = "0.1.0"
+description = "Ten field-written operating rules for AI coding agents - prove state, no fake work, never rush a missed slot - plus a checker that keeps any shareable rules file honest."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Ravi Shanker Chaturvedi" }]
+keywords = ["ai-agents", "agent-rules", "coding-agents", "operating-rules", "agent-operations", "playbook", "claude-code", "codex", "llm", "devtools", "checklist", "no-fake-work", "agent-discipline", "cli", "python"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Software Development :: Documentation",
+  "Topic :: Software Development :: Quality Assurance",
+]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/Ravishankerchaturvedi/agent-operating-rules"
+Issues = "https://github.com/Ravishankerchaturvedi/agent-operating-rules/issues"
+Changelog = "https://github.com/Ravishankerchaturvedi/agent-operating-rules/blob/main/CHANGELOG.md"
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+agent-rules = "agent_rules.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["agent_rules*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
